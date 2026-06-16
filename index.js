@@ -1,0 +1,1 @@
+console.log("¡Velocidad máxima desde el núcleo nativo! 🗿🚀")
